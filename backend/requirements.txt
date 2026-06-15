@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+motor
+pymongo
+python-jose[cryptography]
+passlib[bcrypt]
+python-dotenv
+pydantic-settings
+requests
+openai
+beautifulsoup4
+lxml
